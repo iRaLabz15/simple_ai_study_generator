@@ -1,0 +1,78 @@
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #121212;
+    width: 100%;
+    border: none;
+    outline: none;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 450px;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e0e0e0;
+    margin: 0;
+    border: none;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    border: 1px solid #2a2a2a;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #2a2a2a;
+    color: #ffffff;
+}
+
+.history-card {
+    background: #252525;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    color: #cccccc;
+    text-align: left;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.logout-btn {
+    margin-top: 20px;
+    background: transparent;
+    color: #ff5555;
+    border: 1px solid #ff5555;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.toggle-text {
+    cursor: pointer;
+    color: #4CAF50;
+    margin-top: 15px;
+}

@@ -6,7 +6,8 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "export:frontend": "folder2txt --output frontend.txt \"D:\\SchoolFiles\\BSIT-ProgrammingFiles\\3rd Year (2nd Sem)\\BSIT-3_Ancheta_Labra- AI Tip Generator\\study-tip-frontend\" --exclude node_modules --exclude .angular --exclude .vscode --exclude .git"
   },
   "private": true,
   "dependencies": {
