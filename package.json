@@ -1,0 +1,29 @@
+{
+  "name": "study-tip-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:dev": "nodemon --watch ./**/*.ts --exec npx ts-node server.ts",
+    "export:backend": "folder2txt --output backend.txt D:\\SchoolFiles\\BSIT-ProgrammingFiles\\3rd Year (2nd Sem)\\BSIT-3_Ancheta_Labra- AI Tip Generator\\study-tip-backend --exclude node_modules --exclude .angular --exclude .vscode --exclude .git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.18.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
